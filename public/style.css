@@ -1,0 +1,43 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    --aa-black-pearl: #09152b; /* Text */
+    --aa-green-vouge: #082751;
+    --aa-regal-blue: #063977; /* BackgroundOther / TextHeader */ 
+    --aa-science-blue: #035cc2; 
+    --aa-water-blue: #0286df; /* Hover */
+    --aa-artyclick-sky-blue: #00b0fc;
+    --aa-turquoise-blue: #76d5fe;
+    --aa-light-blue: #b1e7ff; /* Text Background */
+    --aa-alice-blue: #ecf9ff; /* TextOther */
+}
+
+body {
+    background-color: var(--aa-light-blue);
+}
+
+main {
+    background-color: #fff;
+}
+
+footer {
+    background-color: var(--aa-black-pearl);
+    font-size: .70em;
+    font-style: italic;
+}
+
+#addy {
+    text-align: left;
+    float: left;
+    margin: 0;
+    padding: 2em;
+  }
+  
+#copy {
+    text-align: right;
+    float: right;
+    margin: 0;
+    padding: 2em;
+}
