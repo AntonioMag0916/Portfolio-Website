@@ -22,22 +22,16 @@ main {
     background-color: #fff;
 }
 
-footer {
+#footer {
     background-color: var(--aa-black-pearl);
     font-size: .70em;
     font-style: italic;
 }
 
-#addy {
-    text-align: left;
-    float: left;
-    margin: 0;
-    padding: 2em;
-  }
-  
-#copy {
-    text-align: right;
-    float: right;
-    margin: 0;
-    padding: 2em;
+
+
+p, h2{
+    margin-left:20px;
+    margin-right:20px;
 }
+
