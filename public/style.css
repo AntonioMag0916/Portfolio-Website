@@ -16,6 +16,8 @@ html {
 
 body {
     background-color: var(--aa-light-blue);
+    font-family: "consolas", monospace;
+
 }
 
 main {
@@ -30,13 +32,21 @@ main {
 
 
 
-p, h2, h1, img{
+p, h1, h2, h5, img{
     margin-left:20px;
     margin-right:20px;
 }
 
-img {
+
+
+.doFloat {
     float: left
+}
+
+@media (max-width: 630px) {
+    .doFloat {
+        float: none;
+    }
 }
 
 .current {
@@ -45,4 +55,10 @@ img {
 
 .nav-link:hover {
     background-color: var(--aa-light-blue);
+}
+
+
+.footText {
+    font-size: small;
+    font-style: italic;
 }
