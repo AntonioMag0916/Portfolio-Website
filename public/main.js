@@ -1,6 +1,6 @@
 
 if (!getCookie("role")) {
-    setCookie("role", "guest", "", 1);
+    setCookie("role", "guest", 1);
 }
 
 
