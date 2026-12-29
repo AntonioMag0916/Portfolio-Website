@@ -48,10 +48,12 @@ function getCookie(cname) {
 function checkIfAdmin(role) {
     
     if (role == "admin") {
+        document.getElementById("hint").innerHTML = "You got it!";
         document.getElementById("secret").innerHTML = "Good job, you are admin! ANT{yOu_fOUNd_me}";
     }
     else{
-        document.getElementById("secret").innerHTML = "Access denied, only guest.";
+        document.getElementById("hint").innerHTML = "You have found the secret page! Well done but you are not done yet. Is there some kind of way to become 'admin'?"
+        document.getElementById("secret").innerHTML = "Access denied, you are guest.";
     }
 
 }
